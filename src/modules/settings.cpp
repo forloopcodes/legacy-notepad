@@ -25,6 +25,7 @@
 #define FONT_ITALIC_VALUE L"FontItalic"
 #define FONT_UNDERLINE_VALUE L"FontUnderline"
 #define ALWAYS_ON_TOP_VALUE L"AlwaysOnTop"
+#define THEME_VALUE L"Theme"
 #define WINDOW_X_VALUE L"WindowX"
 #define WINDOW_Y_VALUE L"WindowY"
 #define WINDOW_WIDTH_VALUE L"WindowWidth"
@@ -122,6 +123,22 @@ void SaveFontSettings()
 
         RegCloseKey(hKey);
     }
+}
+
+void LoadThemeSetting()
+{
+    DWORD value = 0;
+    DWORD size = sizeof(value);
+    if (RegGetValueW(HKEY_CURRENT_USER, SETTINGS_KEY, THEME_VALUE, RRF_RT_REG_DWORD, nullptr, &value, &size) != ERROR_SUCCESS)
+        return;
+    if (value <= static_cast<DWORD>(Theme::Dark))
+        g_state.theme = static_cast<Theme>(value);
+}
+
+void SaveThemeSetting()
+{
+    DWORD value = static_cast<DWORD>(g_state.theme);
+    RegSetKeyValueW(HKEY_CURRENT_USER, SETTINGS_KEY, THEME_VALUE, REG_DWORD, &value, sizeof(value));
 }
 
 void LoadWindowSettings()

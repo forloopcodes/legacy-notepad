@@ -569,6 +569,7 @@ int WINAPI wWinMain(HINSTANCE hInstance, HINSTANCE, LPWSTR lpCmdLine, int nCmdSh
     }
 
     LoadFontSettings();
+    LoadThemeSetting();
     LoadWindowSettings();
 
     WNDCLASSEXW wc = {};
