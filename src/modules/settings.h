@@ -17,5 +17,7 @@
 
 void LoadFontSettings();
 void SaveFontSettings();
+void LoadThemeSetting();
+void SaveThemeSetting();
 void LoadWindowSettings();
 void SaveWindowSettings();
