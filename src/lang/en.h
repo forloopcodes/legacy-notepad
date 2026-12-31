@@ -103,4 +103,6 @@ inline LangStrings g_langEN = {
 
     L"Windows (CRLF)",
     L"Unix (LF)",
-    L"Macintosh (CR)"};
+    L"Macintosh (CR)",
+
+    L"&Set as Default App"};

@@ -37,6 +37,7 @@ add_executable(legacy-notepad WIN32
     src/modules/dialog.cpp
     src/modules/commands.cpp
     src/modules/menu.cpp
+    src/modules/defaultapp.cpp
     src/modules/settings.cpp
     src/notepad.rc
 )
@@ -45,6 +46,7 @@ target_include_directories(legacy-notepad PRIVATE ${CMAKE_SOURCE_DIR}/src ${CMAK
 target_compile_definitions(legacy-notepad PRIVATE UNICODE _UNICODE)
 
 target_link_libraries(legacy-notepad PRIVATE
+    advapi32
     comctl32
     shlwapi
     comdlg32

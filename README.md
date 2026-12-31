@@ -18,6 +18,7 @@ A lightweight, 25x fast, Windows notepad alternative built with C++17 and Win32 
 - **Always on top**: window pinning support.
 - **Printing**: print and page setup dialogs.
 - **Customizable icon**: change the application icon from `.ico` files or icon libraries such as `.exe`, `.dll`, `.icl`, and `.mun`.
+- **Default app**: **Help > Set as Default App** opens Windows Settings, where you can choose Legacy Notepad for `.txt` and other text files.
 
 ## Requisites
 
@@ -100,6 +101,7 @@ CMakeLists.txt
 | `src/modules/background.*`         | GDI+ background image/opacity/position          |
 | `src/modules/dialog.*`             | Find/replace/goto, font, transparency dialogs   |
 | `src/modules/commands.*`           | Menu command handlers                           |
+| `src/modules/defaultapp.*`         | Register app, open Default Apps settings        |
 | `src/notepad.rc`, `src/resource.h` | Menus, accelerators, icons                      |
 
 ## License

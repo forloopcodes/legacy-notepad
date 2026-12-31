@@ -95,6 +95,8 @@ BEGIN
     BEGIN
         MENUITEM "Check for &Updates...", IDM_HELP_CHECKUPDATES
         MENUITEM "&About Notepad", IDM_HELP_ABOUT
+        MENUITEM SEPARATOR
+        MENUITEM "&Set as Default App", IDM_HELP_SETDEFAULT
     END
 END
 
