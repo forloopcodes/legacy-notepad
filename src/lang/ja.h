@@ -103,4 +103,6 @@ inline LangStrings g_langJA = {
 
     L"Windows (CRLF)",
     L"Unix (LF)",
-    L"Macintosh (CR)"};
+    L"Macintosh (CR)",
+
+    L"既定のアプリに設定(&S)"};

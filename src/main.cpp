@@ -36,6 +36,7 @@
 #include "modules/commands.h"
 #include "modules/settings.h"
 #include "modules/menu.h"
+#include "modules/defaultapp.h"
 #include "lang/lang.h"
 
 LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
@@ -450,6 +451,9 @@ LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wParam, LPARAM lParam)
             break;
         case IDM_HELP_ABOUT:
             HelpAbout();
+            break;
+        case IDM_HELP_SETDEFAULT:
+            HelpSetDefaultApp();
             break;
         }
         return 0;

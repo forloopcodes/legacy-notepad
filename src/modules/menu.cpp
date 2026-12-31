@@ -108,6 +108,7 @@ void UpdateMenuStrings()
     {
         ModifyMenuW(hHelpMenu, 0, MF_BYPOSITION | MF_STRING, IDM_HELP_CHECKUPDATES, lang.menuCheckUpdates.c_str());
         ModifyMenuW(hHelpMenu, 1, MF_BYPOSITION | MF_STRING, IDM_HELP_ABOUT, lang.menuAbout.c_str());
+        ModifyMenuW(hHelpMenu, 3, MF_BYPOSITION | MF_STRING, IDM_HELP_SETDEFAULT, lang.menuSetDefault.c_str());
     }
 
     DrawMenuBar(g_hwndMain);

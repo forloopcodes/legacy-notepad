@@ -112,6 +112,8 @@ struct LangStrings
     std::wstring lineEndingCRLF;
     std::wstring lineEndingLF;
     std::wstring lineEndingCR;
+
+    std::wstring menuSetDefault;
 };
 
 void InitLanguage();
